@@ -1,0 +1,3 @@
+echo Please wait while we set up VS Code and Python...
+
+PowerShell -NoProfile -ExecutionPolicy Bypass -File "%~dp0setup.ps1"
